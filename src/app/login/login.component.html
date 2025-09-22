@@ -1,0 +1,34 @@
+<div class="container-fluid login-screen">
+    <div class="container" style="filter: brightness(100%) !important;">
+        <img src="../../assets/netflix-icon.svg" width="150px" height="50px" alt="Netflix" class="mt-4">
+    </div>
+    <div class="container form-container ">
+        <div class="sign-in-container px-5 p-5 d-flex flex-column justify-content-between">
+            <div class="sign-in-text mb-4">
+                <span>Sign In</span>
+            </div>
+            <div class="input-box d-flex flex-column justify-content-between">
+                <input type="email" id="email" placeholder="Email or mobile number" class="email" autocomplete="off"
+                    required>
+                <input type="password" id="password" placeholder="Password" class="password" autocomplete="off">
+                <button class="sign-in-btn" routerLink="/home">Sign In</button>
+                <span class="or-text text-center">OR</span>
+                <button class="sign-in-code-btn">Use a sign-in code</button>
+                <a class="text-center forgot-password" href="/login">Forgot password&quest;</a>
+            </div>
+            <div>
+                <input type="checkbox" id="rememberme" class="rememberme">
+                <span class="remembermetext">Remember me</span>
+            </div>
+            <div>
+                <button class="signup-link" routerLink="/">New to Netflix?<strong style="color: white;"> Sign up
+                        now.</strong></button>
+            </div>
+            <span class="protected-text">This page is protected by Google reCAPTCHA to ensure you're not a bot.</span>
+            <a href="./learn" class="learn-more">Learn more</a>
+        </div>
+
+    </div>
+
+</div>
+<router-outlet />

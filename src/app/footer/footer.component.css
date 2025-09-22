@@ -1,0 +1,41 @@
+.social-icons {
+  font-size: 12px;
+}
+
+.social-icons a {
+  color: #9e9191;
+}
+
+.social {
+  width: 120px;
+  color: white;
+}
+
+.footer {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #dc3545;
+}
+
+.footer-cpy {
+  font-size: 8px;
+  display: inline-block;
+  width: 170px !important;
+}
+
+.terms-of-use {
+  list-style-type: none;
+  font-size: 12px;
+}
+
+.chevron-up {
+  border: 1px solid red;
+  width: 42px;
+  height: 35px;
+  background-color: red;
+  cursor: pointer;
+}
+
+.chevron-up-icon {
+  font-size: 25px;
+}

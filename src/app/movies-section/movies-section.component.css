@@ -1,0 +1,42 @@
+.movie-list {
+  font-weight: 500;
+  margin: 0;
+  height: auto;
+  
+}
+
+.chevron-right {
+  height: 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: white;
+}
+
+.movie > img {
+  border-radius: 4px;
+}
+
+.movies {
+  overflow-x: auto;
+  overflow-y: hidden;
+  gap: 0.6rem;
+  scrollbar-width: auto;
+}
+
+.movie {
+  flex: 0 0 auto; /* prevents shrinking */
+}
+
+.recommended-movies {
+  margin-bottom: 5rem !important;
+}
+
+.movie-lists {
+  border-bottom: 1px solid #0a0a0a;
+  background-color: #0a0a0a;
+}
+
+.title {
+  color: white;
+  font-weight: 600;
+}

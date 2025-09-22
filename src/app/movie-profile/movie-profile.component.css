@@ -1,0 +1,81 @@
+.movie-profile-container {
+  background-image: url("../../assets/movie-app.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  color: white;
+  height: 34em;
+}
+
+.movie-profile {
+  width: 270px;
+  height: 334px;
+}
+
+.horror::after,
+.scify::after {
+  content: "";
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  display: inline-block;
+  background-color: white;
+  vertical-align: middle;
+  margin: 8px;
+  font-weight: 700;
+}
+
+.movie-journer {
+  width: 200px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.content-age {
+  padding: 1px 4px;
+  border-radius: 4px;
+}
+
+.movie-description {
+  font-size: 11px;
+}
+
+.plot {
+  font-weight: 700;
+}
+
+.description-less {
+  height: 110px;
+  text-align: justify;
+}
+
+.description-more {
+  height: 250px;
+  text-align: justify;
+}
+.showmore {
+  width: 0;
+  height: 0;
+  position: relative;
+  bottom: 32px;
+  left: 90%;
+  font-weight: 700;
+}
+
+.showless {
+  position: relative;
+  bottom: 43px;
+  left: 46px !important;
+  font-weight: 700;
+}
+
+.videoplaybtn {
+  padding: 12px 26px;
+  border-color: #dc3545 !important;
+  border-radius: 4px;
+  background-image: linear-gradient(to bottom, #ff0912, #fc0915);
+}
+
+.videoplay {
+  font-size: 12px;
+  font-weight: 500;
+}

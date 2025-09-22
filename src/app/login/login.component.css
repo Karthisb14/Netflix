@@ -1,0 +1,146 @@
+.login-screen {
+  background: radial-gradient(
+      rgba(0, 0, 0, 0.5),
+      rgba(0, 0, 0, 0.5),
+      rgba(0, 0, 0, 0.8)
+    ),
+    url("../../assets/netlfix.jpg") !important;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 100%;
+}
+
+.form-container {
+  border: 1px solid rgba(0, 0, 0, 0.6);
+  width: 488px;
+  height: 720px;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.email,
+.password {
+  width: 362px;
+  height: 57px;
+  border: 1px solid #5f5f5e;
+  border-radius: 6px;
+  color: white;
+  padding-left: 20px;
+}
+
+.sign-in-text {
+  color: white;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.sign-in-container {
+  width: 93%;
+  height: 88%;
+}
+
+.sign-in-btn {
+  border: 1px solid #e50815 !important;
+  width: 362px;
+  height: 38px;
+  padding: 6px 10px;
+  border-radius: 4px;
+  font-size: 15px;
+  font-weight: 600;
+  background: #c2101c;
+  color: white;
+}
+
+.sign-in-code-btn {
+  border: 1px solid #3b413d !important;
+  width: 362px;
+  height: 38px;
+  padding: 6px 10px;
+  border-radius: 4px;
+  font-size: 15px;
+  font-weight: 700;
+  background: #3b413d;
+  color: white;
+  opacity: 0.7;
+}
+
+.or-text {
+  color: white;
+}
+
+.input-box {
+  height: 300px;
+}
+
+input::placeholder {
+  font-size: 14px;
+  font-weight: 500;
+  color: rgb(255, 255, 255);
+}
+
+input {
+  background: #101010 !important;
+  opacity: 0.5;
+}
+
+.forgot-password {
+  color: white;
+  text-align: center;
+}
+
+input[type="checkbox"] {
+  padding: 2px;
+  margin-right: 8px;
+}
+
+.remembermetext {
+  color: white;
+}
+
+.signup-link {
+  color: #b7b7b6;
+  font-size: 15px;
+}
+
+.protected-text {
+  color: #b7b7b6;
+  font-size: 12px;
+}
+
+.learn-more {
+  font-size: 12px;
+}
+
+.email:focus ~ .emailaddress,
+.email:not(:focus):valid ~ .emailaddress {
+  top: -9px;
+  font-size: 12px;
+  transition: linear 0.2s;
+  cursor: text;
+}
+
+.emailaddress {
+  position: absolute;
+  z-index: 99;
+  left: 20px;
+  top: 3px;
+  color: #bbb9b9;
+  outline-color: white;
+  pointer-events: none;
+}
+
+input.ng-dirty > .emailaddress {
+  position: absolute;
+  z-index: 99;
+  left: 20px;
+  top: 3px;
+  color: #bbb9b9;
+  outline-color: white;
+  pointer-events: none;
+}
+
+.password {
+  top: 3px;
+  color: #bbb9b9;
+  outline-color: white;
+  pointer-events: none;
+}

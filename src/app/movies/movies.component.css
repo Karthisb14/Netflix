@@ -1,0 +1,20 @@
+.movietitle {
+  color: white;
+  font-weight: 900;
+  font-size: 4rem;
+  height: 192px;
+}
+
+.movie {
+  cursor: pointer;
+}
+
+.container-fluid {
+  width: 100%;
+}
+
+.row {
+  display: flex;
+  justify-content: center;
+  padding: 36px;
+}

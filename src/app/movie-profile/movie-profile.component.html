@@ -1,0 +1,38 @@
+<div class="container-fluid movie-profile-container d-flex flex-column justify-content-center">
+    <div class="movie-profile d-flex flex-column">
+        <div class="movie-journer align-items-center justify-content-between">
+            <span class="horror">
+                HORROR
+            </span>
+            <span class="scify">
+                SCIFY
+            </span>
+            <span class="tv-series">
+                TV SERIES
+            </span>
+        </div>
+        <h2 class="fw-bold">
+            Stranger Things
+        </h2>
+        <div class="movie-details movie-journer d-flex justify-content-between">
+            <span>2019</span>
+            <span class="border border-1 content-age">12+</span>
+            <span>IMDB 7.1</span>
+            <span>1 h 56 min</span>
+        </div>
+        <div class="h-50 lh-2 d-flex flex-column movie-description mt-2">
+            <span class="plot mb-1">PLOT +</span>
+            <p *ngIf="!showMore" class="description-less"> {{content.slice(0,256)}}</p>
+            <p *ngIf="showMore" class="description-more"> {{content}}</p>
+            <!-- <button (click)="toggleReadMore()" [ngClass]="showMore ? 'showmore' : 'showless'">Read {{ showMore ?
+                'Less':
+                'More'}}</button> -->
+        </div>
+        <div class="d-flex flex-row justify-content-between videoplay">
+            <button class="border videoplaybtn"><fa-icon [icon]="faPlay" class="me-2"></fa-icon>Play
+                Now</button>
+            <button class=""><fa-icon [icon]="faPlus" class="me-2"></fa-icon>Add to Watch List</button>
+        </div>
+    </div>
+
+</div>

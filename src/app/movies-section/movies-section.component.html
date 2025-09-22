@@ -1,0 +1,19 @@
+<div class="container-fluid movie-list mb-4">
+    <div class="column d-flex flex-column justify-content-between movie-lists">
+        <div class="d-flex flex-column h-50 justify-content-between">
+            <div class="d-flex flex-row justify-content-between mb-3 mt-2">
+                <span class="title">{{movietitle}}</span>
+                <div class="chevron-right d-flex justify-content-center">
+                    <button (click)="clickSellAllBtn()">
+                        See All<fa-icon [icon]="faChevronRight" class="ms-2"></fa-icon>
+                    </button>
+                </div>
+            </div>
+            <div class="movies d-flex align-items-center">
+                <div class="movie" *ngFor="let movie of this.moviesdata">
+                    <img [src]="movie.primaryImage" alt="movie-image" width="150px" height="200px">
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

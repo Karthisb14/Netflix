@@ -1,0 +1,11 @@
+<div class="movietitle d-flex justify-content-center align-items-center">
+    <span>{{title}}</span>
+</div>
+
+<div class="container-fluid">
+    <div class="row">
+        <div class="col-1 me-4 mb-5 movie" *ngFor="let movie of this.movies">
+            <img [src]="movie.primaryImage" alt="movie-image" width="150px" height="200px">
+        </div>
+    </div>
+</div>

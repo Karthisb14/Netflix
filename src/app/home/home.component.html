@@ -1,0 +1,12 @@
+<app-movie-profile />
+<div class="movies-section">
+    <app-movies-section [movietitle]="popularMovies" [moviesdata]="movies" />
+    <app-movies-section [movietitle]="latestSeriesTitle" [moviesdata]="series" />
+    <app-movies-section [movietitle]="recommendedMovieTitle" [moviesdata]="recommended" />
+</div>
+
+<div class="close-button">
+    <button class="chevron-up float-end me-5">
+        <fa-icon [icon]="faChevronUp" class="chevron-up-icon"></fa-icon>
+    </button>
+</div>
